@@ -14,9 +14,14 @@ void FileHandler::FileReader()
 		char znak;
 		while (odczyt.get(znak))
 		{
+			if (65 <= znak && znak <=90)
+			{
+				znak += 32; // usuwanie duzych liter
+			}
 			content+= znak;
 		}
 		cout << content;
+		
 		
 	}
 	else

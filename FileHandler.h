@@ -8,7 +8,7 @@ class FileHandler
 	string content;
 
 public:
-	FileHandler(string FileNamePrzekaz) : FileName(FileNamePrzekaz), content("") {}
+	FileHandler(const string& FileNamePrzekaz) : FileName(FileNamePrzekaz), content("") {}
 	
 	string getFileName() const { return FileName; }
 	string getContent() const { return content; }
